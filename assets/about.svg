@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="474" viewBox="0 0 900 474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <defs>
+    <linearGradient id="bg_ab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1824"/>
+      <stop offset="1" stop-color="#070d15"/>
+    </linearGradient>
+    <linearGradient id="ln_ab" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee7cf"/>
+      <stop offset="1" stop-color="#9fb8ff"/>
+    </linearGradient>
+    <pattern id="grid_ab" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7ee7cf" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="473" rx="14" fill="url(#bg_ab)" stroke="#1f3447"/>
+  <rect x=".5" y=".5" width="899" height="473" rx="14" fill="url(#grid_ab)"/>
+
+  <!-- Top Motto Banner -->
+  <text x="28" y="34" font-size="11" letter-spacing="2" fill="#6b8299">OPERATOR DOSSIER // SYSTEM + DESIGN</text>
+  <rect x="616" y="16" width="256" height="24" rx="6" fill="#f4a261" fill-opacity=".12" stroke="#f4a261" stroke-opacity=".45"/>
+  <text x="744" y="32" font-size="11.5" font-weight="700" letter-spacing="1.5" text-anchor="middle" fill="#f4a261">"SKETCH IT. CODE IT. SHIP IT."</text>
+  <line x1="28" y1="50" x2="872" y2="50" stroke="#1f3447"/>
+
+  <rect x="28" y="66" width="74" height="22" rx="5" fill="#7ee7cf" fill-opacity=".12" stroke="#7ee7cf" stroke-opacity=".45"/><text x="65" y="81" font-size="11" letter-spacing="1.5" text-anchor="middle" fill="#7ee7cf">NOW</text><text x="120" y="82" font-size="14.5" font-weight="700" fill="#e8f1f8">AI Automation Intern @ 91Ninjas (Nov 2025 → Present)</text><text x="120" y="104" font-size="12" fill="#8fa5b9">n8n SEO pipelines (80+ inputs/wk, ~70% less manual effort), Next.js + FastAPI agentic web app</text><text x="120" y="121" font-size="12" fill="#8fa5b9">(1,300+ tests), Python + Chromium browser automation &amp; AI on-brand graphic design tool.</text><rect x="28" y="152" width="74" height="22" rx="5" fill="#9fb8ff" fill-opacity=".12" stroke="#9fb8ff" stroke-opacity=".45"/><text x="65" y="167" font-size="11" letter-spacing="1.5" text-anchor="middle" fill="#9fb8ff">BEFORE</text><text x="120" y="168" font-size="14.5" font-weight="700" fill="#e8f1f8">Design Intern @ 91Ninjas (Dec 2024 → Nov 2025)</text><text x="120" y="190" font-size="12" fill="#8fa5b9">Delivered 10–15 monthly B2B SaaS blog visuals &amp; social creatives plus responsive web/mobile</text><text x="120" y="207" font-size="12" fill="#8fa5b9">UI components; transitioned from in-office intern to remote freelance designer.</text><rect x="28" y="238" width="74" height="22" rx="5" fill="#f4a261" fill-opacity=".12" stroke="#f4a261" stroke-opacity=".45"/><text x="65" y="253" font-size="11" letter-spacing="1.5" text-anchor="middle" fill="#f4a261">LEAD</text><text x="120" y="254" font-size="14.5" font-weight="700" fill="#e8f1f8">Creatives Head: ACM SRM · Startup Summit 1.0 · SRMKZILLA</text><text x="120" y="276" font-size="12" fill="#8fa5b9">Directed a 20-member team at ACM SRM (solely designed acmsrm.in), led Startup Summit 1.0</text><text x="120" y="293" font-size="12" fill="#8fa5b9">branding (500+ attendees, 60+ assets), and served as Creatives Associate Lead at SRMKZILLA.</text><rect x="28" y="324" width="74" height="22" rx="5" fill="#7ee7cf" fill-opacity=".12" stroke="#7ee7cf" stroke-opacity=".45"/><text x="65" y="339" font-size="11" letter-spacing="1.5" text-anchor="middle" fill="#7ee7cf">STUDY</text><text x="120" y="340" font-size="14.5" font-weight="700" fill="#e8f1f8">B.Tech CSE @ SRM IST, Chennai (2023 → 2027) · GPA: 8.83/10</text><text x="120" y="362" font-size="12" fill="#8fa5b9">NPTEL Certified in Java &amp; Graphic Design · Community Connect Government Hospital volunteer.</text><rect x="28" y="393" width="74" height="22" rx="5" fill="#f4a261" fill-opacity=".12" stroke="#f4a261" stroke-opacity=".45"/><text x="65" y="408" font-size="11" letter-spacing="1.5" text-anchor="middle" fill="#f4a261">WINS</text><text x="120" y="409" font-size="14.5" font-weight="700" fill="#e8f1f8">1st Place STEAM Hackathon · Runner-Up Hack Odyssey 2025</text><text x="120" y="431" font-size="12" fill="#8fa5b9">Shipped a 3D interactive React Native anatomy app in 36h (1st Place) &amp; soil-crop irrigation app.</text>
+</svg>

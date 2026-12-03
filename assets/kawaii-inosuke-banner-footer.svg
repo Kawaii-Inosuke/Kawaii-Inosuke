@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="Kawaii Inosuke">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c131d"/><stop offset="1" stop-color="#080d15"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f5fa"/><stop offset=".55" stop-color="#b9c9d9"/><stop offset="1" stop-color="#ff9ec7"/></linearGradient>
+<clipPath id="wipe"><rect x="0" y="56" width="900" height="0"><animate attributeName="height" from="0" to="336" dur="1.6s" begin="0.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .2 1"/></rect></clipPath>
+</defs>
+<rect x=".5" y=".5" width="899" height="459" rx="12" fill="url(#bg)" stroke="#223044"/>
+<line x1="0" y1="34" x2="900" y2="34" stroke="#1a2536"/>
+<circle cx="22" cy="17" r="5.5" fill="#ff5f57"/><circle cx="42" cy="17" r="5.5" fill="#febc2e"/><circle cx="62" cy="17" r="5.5" fill="#28c840"/>
+<text x="450.0" y="21" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6c7d93">kawaii-inosuke@github: ~$ ./wordmark.sh --name</text>
+<g clip-path="url(#wipe)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="url(#ink)">
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" keyTimes="0.00;0.25;0.50;0.75" calcMode="discrete" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+<text x="50" y="72" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs     `=SSSS=       +SSSSS=      sSSS=     `SSSSs      SSSS=      sSSSSS+        -SSSS-    sSSSS</text>
+<text x="50" y="84" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs    -SSSSS-       `SSSSSSS`     =SSSS     +SSSSS`    -SSSS-     -SSSSSSs        +SSSS-    sSSSS</text>
+<text x="50" y="96" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs   +SSSSs`        +SSSSSSS=     -SSSS-    sSSSSS+    =SSSS      sSSSSSSS+       +SSSS-    sSSSS</text>
+<text x="50" y="108" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs `sSSSS=         `SSSS=SSSS`     SSSS=   `SSSsSSs    SSSS=     -SSSS=SSSs       +SSSS-    sSSSS</text>
+<text x="50" y="120" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs-SSSSS-          +SSSS sSSS=     =SSSS   -SSS-SSS`  `SSSS-     sSSS=`SSSS-      +SSSS-    sSSSS</text>
+<text x="50" y="132" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSSs`          `SSSS+ +SSSS`    -SSSS-  =SS= SSS+  +SSSS     -SSSS- =SSSs      +SSSS-    sSSSS</text>
+<text x="50" y="144" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSS=            +SSSS   SSSS=     SSSS=  SSS- =SS=  sSSS=     sSSSs  `SSSS-     +SSSS-    sSSSS</text>
+<text x="50" y="156" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS+          `SSSS+   +SSSS`    =SSSs -SSS  -SSS``SSSS-    -SSSS-   =SSSs     +SSSS-    sSSSS</text>
+<text x="50" y="168" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSsSSSSs`        +SSSS-```-SSSS=    -SSSS`=SS=   SSS-+SSSS`    sSSSS````+SSSS-    +SSSS-    sSSSS</text>
+<text x="50" y="180" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs =SSSSS-      `SSSSSSSSSSSSSSS`    SSSS=SSS-   =SS=sSSS=    -SSSSSSSSSSSSSSs    +SSSS-    sSSSS</text>
+<text x="50" y="192" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs  +SSSSS+     +SSSSSSSSSSSSSSS=    =SSSSSSS    -SSSSSSS+    =SSSSSSSSSSSSSSS-   +SSSS-    sSSSS</text>
+<text x="50" y="204" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs   `sSSSSs`   SSSSs+++++++=SSSS`   +SSSSSS=     SSSSSSS`   -SSSS=+++++++sSSSs   +SSSS-    sSSSS</text>
+<text x="50" y="216" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs     =SSSSS- +SSSS-       `SSSS=   `SSSSSS-     =SSSSSs    =SSSS        +SSSS-  +SSSS-    sSSSS</text>
+<text x="50" y="228" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs      -SSSSS=SSSSs         =SSSS`   sSSSSS`     -SSSSS+   -SSSS+         SSSSs  +SSSS-    sSSSS</text>
+<text x="50" y="240" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="252" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="264" textLength="800" lengthAdjust="spacing" xml:space="preserve">sss=   -ssss`    +sss      -=sSSSs=-       -=sSSSss=-    sss=     sss=   -sss-    +sss+  +sssssssss=</text>
+<text x="50" y="276" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSSSs    =SSS    `sSSSSSSSSSS-    +SSSSSSSSS+   `SSS=     SSS=   +SSS-  `sSSS+   =SSSSSSSSS=</text>
+<text x="50" y="288" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSSSS=   =SSS   `SSSS+   -SSSS-  `SSS+    -+-   `SSS=     SSS=   +SSS- +SSSs`    =SSS------`</text>
+<text x="50" y="300" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSSsSS-  =SSS   =SSS-     `SSSs  `SSS+          `SSS=     SSS=   +SSS+=SSS+      =SSS`      </text>
+<text x="50" y="312" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-sSS` =SSS   SSSS       sSSS`  sSSSSs=+-     `SSS=     SSS=   +SSSSSSs-       =SSSs=====-</text>
+<text x="50" y="324" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS--SSs =SSS  `SSSs       =SSS`  `=SSSSSSSS+   `SSS=     SSS=   +SSSSSS=        =SSSSSSSSS-</text>
+<text x="50" y="336" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS- +SS==SSS   SSSS       sSSS`     -+=sSSSS-  `SSS=     SSS=   +SSSsSSSs`      =SSS+-----`</text>
+<text x="50" y="348" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-  =SSSSSS   =SSS-     `SSSs          -SSS+   SSSs    `SSS=   +SSS-+SSSS+     =SSS`      </text>
+<text x="50" y="360" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-  `sSSSSS   `SSSS+`  -SSSS-  `s+-`  `+SSS-   =SSS+  `=SSS-   +SSS- `sSSS=`   =SSS+------</text>
+<text x="50" y="372" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-   -SSSSS    `sSSSSSSSSSS-   `SSSSSSSSSS=    `sSSSSSSSSS=    +SSS-   +SSSS-  =SSSSSSSSSS</text>
+<text x="50" y="384" textLength="800" lengthAdjust="spacing" xml:space="preserve">sss=   -sss`    +ssss      -=sSSSs=-      -==sSSSs=-       -=sSSSs=-     -sss-    -=sss+ +sssssssss=</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0.00;0.25;0.50;0.75" calcMode="discrete" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+<text x="50" y="72" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS     `sSSSSs       +SSSSS=      SSSSs     `SSSS=      sSSS=      =SSSSS-        +SSSS-    =SSSs</text>
+<text x="50" y="84" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS    -sSSSS+       `SSSSSSS      =SSSs     -SSSSS`    -SSSS`     -SSSSSSs        -SSSS-    SSSSS</text>
+<text x="50" y="96" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS   +SSSS=         =SSSSSSS+     `SSSS-    sSSSSS+    +SSSS      sSSSSSSS-       -SSSS+    SSSSS</text>
+<text x="50" y="108" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs -sSSSS+          SSSSsSSSS`     SSSSs   `SSS=SSS    =SSS=     `SSSSsSSSS       +SSSS+    =SSSS</text>
+<text x="50" y="120" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs`SSSSs`          =SSSs sSSS+     =SSSs   -SSs`SSS`   SSSS`     sSSS= SSSS-      -SSSS-    sSSSS</text>
+<text x="50" y="132" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS=            sSSS+ +SSSS`    -SSSS`  =SS= sSS+  =SSSS     `SSSS- =SSSS      -SSSS-    SSSSS</text>
+<text x="50" y="144" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSS=            =SSSS`  SSSS+     SSSS=  SSS` =SSs  sSSSs     sSSSS  -SSSS-     -SSSS+    =SSSS</text>
+<text x="50" y="156" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS=           SSSS=   +SSSS`    =SSSs -SSs  -SSS``SSSS+    -SSSS-   sSSSS     -SSSS+    sSSSS</text>
+<text x="50" y="168" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSsSSSSS         +SSSS`  -`SSSS+    -SSSS`=SS+   SSS--SSSS     sSSSs````-SSSS+    +SSSS-    SSSSS</text>
+<text x="50" y="180" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS= =SSSSs`      `SSSSSSSSSSSSSSS`    SSSS+SSS+   =SS=sSSSs    -SSSSSSSSSSSSSSs    +SSSS+    sSSSS</text>
+<text x="50" y="192" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs  -SSSSS+     +SSSSSSSSSSSSSSS+    =SSSSSSS    `SSSSSSS+    =SSSSSSSSSSSSSSS+   +SSSS+    SSSSS</text>
+<text x="50" y="204" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=   `SSSSSs    sSSS=---++++sSSSS    +SSSSSS=     SSSSSSS`   -SSSS=+++----sSSS=   +SSSS+    sSSSS</text>
+<text x="50" y="216" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=     +SSSSS+ =SSSS-       `SSSS+   `SSSSSS-     =SSSSS=    sSSSs`       +SSSS-  -SSSS-    sSSSS</text>
+<text x="50" y="228" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS      +sSSSS+SSSSs         +SSSS`   SSSSSS`     `SSSSS-   -SSSS=         sSSSS  -SSSS+    SSSSS</text>
+<text x="50" y="240" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="252" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="264" textLength="800" lengthAdjust="spacing" xml:space="preserve">s=s=   -=SS=`    +s==      +=sSSsSs-       -=SSSSS==`   `s==+     ss==   -Sss`    =sss=  +==s===s==+</text>
+<text x="50" y="276" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSSSS    =SSS    `sSSSSSSSSSs-    +SSSSSSSSS-   `SSSs     SSS=   +SSS-  -=SSS=   +SSSSSSSSS=</text>
+<text x="50" y="288" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSSSS=   +SSS   -sSSS+   `SSSS-  -SSS=   ` +-    SSS=     SSS=   +SSS` -sSSS`    =SSS+`--`- </text>
+<text x="50" y="300" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   `SSSSSS+  =SSS   =SSS+     -SSS=  `SSS-           SSS=     SSS+   -SSS+sSSS=      =SSS`      </text>
+<text x="50" y="312" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS`sSs  =SSS   SSSs       sSSS`  =SSSsSs+-      SSS=     SSS=   +SSSSSSS-       +SSS==ssss-</text>
+<text x="50" y="324" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   -SSS--SSs +SSS   SSSs       sSSS-  `sSSSSSSSS+    SSSs     SSS=   -SSSSSS=        =SSSSSSSSS-</text>
+<text x="50" y="336" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSS=   -SSS- +SS==SSS   SSSs       sSSS`     `-+=SSSS+   SSS=    `SSS=   +SSS=SSSs-      sSSS-``--- </text>
+<text x="50" y="348" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSS=   -SSS`  sSSSSSS   =SSS+     -SSSs          `SSS+   SSSs    -SSSs   =SSS--SSSS-     =SSS`      </text>
+<text x="50" y="360" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSS=   -SSS-   SSSSSS    sSSS-   +SSSS`  `==`    +SSS`   =SSS=  `sSSS-   =SSS-  sSSS=    =SSS+-----`</text>
+<text x="50" y="372" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSS-   -SSSSS     SSSSSSSSSSS-    SSSSSSSSSSs    `sSSSSSSSSS+    -SSS-   =SSSS`  +SSSSSSSSSS</text>
+<text x="50" y="384" textLength="800" lengthAdjust="spacing" xml:space="preserve">s=ss   `s=s`    +==s=      `==SSSS=-      -==ssSsS+-       ++=sSSs+-     +===-    `s=S=+ -=sssSSs==s</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" keyTimes="0.00;0.25;0.50;0.75" calcMode="discrete" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+<text x="50" y="72" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs     `sSSSS+       =SSSSS=      SSSS+     `SSSSs      SSSS=      sSSSSS-        +SSSS+    =SSSs</text>
+<text x="50" y="84" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs    `SSSSS-       `SSSSSSS-     =SSSS     -SSSSS     +SSSS`     `SSSSSSS        +SSSS-    sSSSS</text>
+<text x="50" y="96" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=   +SSSS=`        +SSSSSSS=     `SSSS`    =SSSSS=    =SSSS      =SSSSSSS-       -SSSS-    =SSSS</text>
+<text x="50" y="108" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=  =SSSS=          SSSS=SSSS      SSSS=    SSS=SSs    sSSS=     `SSSSsSSS=       +SSSS-    sSSSS</text>
+<text x="50" y="120" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS-sSSSS-          +SSSs SSSS=     =SSSs   -SSs+SSS-  `SSSS`     =SSSs SSSS-      -SSSS+    sSSSS</text>
+<text x="50" y="132" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS=`          `SSSS= +SSSS`    +SSSS-  sSS= SSS+  =SSSS     -SSSS` +SSSs      +SSSS+    =SSSS</text>
+<text x="50" y="144" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSS=            =SSSs`  SSSS=     SSSS=  SSS- +SSs  sSSSs     sSSS=   SSSS-     +SSSS+    =SSSS</text>
+<text x="50" y="156" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS-           SSSS=   =SSSS-    sSSSS `SSs  -SSS``SSSS-    `SSSS-   =SSSs     -SSSS-    =SSSS</text>
+<text x="50" y="168" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs=SSSS=         =SSSS-`` `SSSS+    -SSSS`=SS=   SSS-+SSSS     =SSSS   --SSSS-    +SSSS+    SSSSS</text>
+<text x="50" y="180" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs sSSSSs-      `SSSSSSSSSSSSSSS`    SSSS+SSS`   =SS==SSSs    -SSSSSSSSSSSSSSS    -SSSS+    SSSSS</text>
+<text x="50" y="192" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs  -SSSSS=     =SSSSSSSSSSSSSSS=    =SSSSSSS    -SSSSSSS-    sSSSSSSSSSSSSSSS-   -SSSS-    =SSSS</text>
+<text x="50" y="204" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs   `=SSSS=`   sSSSs+=+-+=+=SSSS    +SSSSSSs     SSSSSSS-   -SSSS=-++-+=-sSSSs   +SSSS-    SSSSS</text>
+<text x="50" y="216" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS     sSSSSS- +SSSS-       `SSSS=   `SSSSSS+     =SSSSS=    =SSSs`       -SSSS+  +SSSS+    SSSSS</text>
+<text x="50" y="228" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs      +SSSSS+sSSSs         sSSSS    sSSSSS      -SSSSS+   -SSSS+         SSSSs  -SSSS-    =SSSS</text>
+<text x="50" y="240" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="252" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="264" textLength="800" lengthAdjust="spacing" xml:space="preserve">=ss=   `S=s=     =s==      +=ssSss=+       `=sSSsSS=-    s===     =ss+   +==s+    +s=S+  +=ssSss=ss=</text>
+<text x="50" y="276" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSSSS    =SSS    -SSSSSSSSSSs-    +SSSSSSSSS=   `SSSs    `SSSs   +SSS-  `SSSS+   +SSSSSSSSSs</text>
+<text x="50" y="288" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   -SSSSS+   +SSS   `SSSs+   -SSSS-  `SSS=    ---    SSSs     SSS=   =SSS- -SSSs-    =SSS+`````-</text>
+<text x="50" y="300" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSSsSS-  +SSS   sSSS-      SSSs  `SSS+          -SSSs     SSSs   +SSS-=SSS=      =SSS-      </text>
+<text x="50" y="312" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   -SSS+SSS- =SSS   SSSs       sSSS`  =SSSs=+--      SSS=    `SSSs   -SSSSSSS`       +SSS=sssss-</text>
+<text x="50" y="324" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS`-SSS =SSS  -SSSS       =SSS`  `sSSSSSSSS-    SSS=    `SSSs   =SSSSSS+        +SSSSSSSSS+</text>
+<text x="50" y="336" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS+ -SS==SSS   SSSS       SSSS      -=+=SSSS+   SSSs    `SSS=   =SSSSSSS=-      =SSS+`---``</text>
+<text x="50" y="348" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSS`  =SSsSSS   =SSS+     -SSS=          -SSS-   SSSS    `SSSs   =SSS+-sSSS+     =SSS-      </text>
+<text x="50" y="360" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-   sSSSSS   `SSSs+`  +SSSS`  -s+-   `-SSS+   =SSS-  `=SSS+   +SSS+  =SSSs`   sSSS-`-````</text>
+<text x="50" y="372" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   +SSS+   `SSSSS    -sSSSSSSSSSS+   `SSSSSSSSSS=    `SSSSSSSSSS+    -SSS+   +SSSS+  =SSSSSSSSSS</text>
+<text x="50" y="384" textLength="800" lengthAdjust="spacing" xml:space="preserve">=SS=   -S==-    +=sS=      ++sSSSs=-      -+=ssSsss-       -sssSS==`     +=ss-    `=sss- -=s=s=Sss=s</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" keyTimes="0.00;0.25;0.50;0.75" calcMode="discrete" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+<text x="50" y="72" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS      =SSSSs       +SSSSS=      SSSSs      SSSS=      sSSS=      sSSSSS-        +SSSS-    SSSSS</text>
+<text x="50" y="84" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=    +sSSSs-        SSSSSSS`     =SSSs     -SSSSS`    -SSSS`     `SSSSSSs        -SSSS-    SSSSS</text>
+<text x="50" y="96" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=   +SSSSS         +SSSSSSS+     -SSSS-    sSSSSS-    +SSSs      sSSSSSSS-       +SSSS+    sSSSS</text>
+<text x="50" y="108" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS= `=SSSS+         `SSSS=SSSS      SSSS+    SSSsSSS    =SSS=     `SSSSsSSSs       -SSSS-    sSSSS</text>
+<text x="50" y="120" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=-SSSSS+          +SSSS sSSS+     =SSSs   -SSs+SSS`  `SSSS-     sSSSs-SSSS-      -SSSS-    sSSSS</text>
+<text x="50" y="132" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSSs           `sSSS= +SSSS`    -SSSS`  sSSs SSS-  =SSSS     `SSSS- sSSSS      +SSSS-    sSSSS</text>
+<text x="50" y="144" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSS=            =SSSs`  sSSS+     SSSS=  SSS- =SS=  sSSS=     sSSSs   SSSS+     -SSSS-    =SSSS</text>
+<text x="50" y="156" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSSSSS+           SSSS+   -SSSS     =SSSs +SSS  -SSS`-SSSS-    -SSSS-   =SSSS     +SSSS+    SSSSS</text>
+<text x="50" y="168" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSSsSSSSs`        =SSSS- ```SSSS=    +SSSS`=SS+   SSS-+SSSS     sSSSS-`  -SSSS-    -SSSS+    sSSSS</text>
+<text x="50" y="180" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS= =SSSSS-       sSSSSSSSSSSSSSS     SSSS=sSS`   =SS+SSSSs    `SSSSSSSSSSSSSSS    +SSSS+    SSSSS</text>
+<text x="50" y="192" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=  -SSSSS+     +SSSSSSSSSSSSSSS=    =SSSSSSS    -SSSSSSS+    SSSSSSSSSSSSSSSS-   +SSSS+    sSSSS</text>
+<text x="50" y="204" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS=   -=SSSS=-   sSSSS=++++--=SSSS    -SSSSSSs     SSSSSSS`   -SSSS=++++++-SSSSs   +SSSS-    =SSSS</text>
+<text x="50" y="216" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSS     +SSSSS+ =SSSS`       `SSSS+    SSSSSS-     =SSSSS=    sSSSS        +SSSS-  -SSSS+    sSSSS</text>
+<text x="50" y="228" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSSs      +SSSSS+SSSSS         sSSSS    sSSSSS`     -SSSSS+   -SSSS=         SSSS=  +SSSS+    sSSSS</text>
+<text x="50" y="240" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="252" textLength="800" lengthAdjust="spacing" xml:space="preserve">                                                                                                    </text>
+<text x="50" y="264" textLength="800" lengthAdjust="spacing" xml:space="preserve">sss=   `sSS=     +sSS      -+SSSss=-       -=SSSSsS=-    S=s=     S=S+   -S==`    +=Ss+  +s=Ss=Ss=S=</text>
+<text x="50" y="276" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSSSS    +SSS    -sSSSSSSSSSs-    +SSSSSSSSS+    SSS=     SSSs   +SSS`  -SSSS-   =SSSSSSSSSs</text>
+<text x="50" y="288" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   -SSSSS=   =SSS    sSSs+`  -SSSS-  `SSS=`  `-=+   `SSS=    `SSS=   +SSS+ -SSS=-    sSSS+--`---</text>
+<text x="50" y="300" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSS=   -SSSsSS-  =SSS   sSSS-     -SSS=   SSS+          `SSS=    `SSS=   +SSS+sSSS=      =SSS-      </text>
+<text x="50" y="312" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   +SSS-SSS` +SSS   SSSS       =SSS`  =SSSSS=+-     `SSSs     SSSs   +SSSSSSs`       +SSSs==s==`</text>
+<text x="50" y="324" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   +SSS-`SSS =SSS   SSSS       =SSS-  -=SSSSSSSS+    SSS=    `SSS=   =SSSSSS=        +SSSSSSSSS+</text>
+<text x="50" y="336" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS` -SS++SSS   SSSS       =SSS      --==SSSS`  `SSS=     SSS=   =SSSsSSS=`      =SSS+++-`- </text>
+<text x="50" y="348" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS-  =SSsSSS   sSSS-     -SSS=          -SSS+   SSSs     SSS+   +SSS--SSSS+     =SSS`      </text>
+<text x="50" y="360" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSs   -SSS`  `SSSSSS   -SSSS+   -sSSS-  `s+``   +SSS-   +SSS+   sSSS-   =SSS-  sSSS=    =SSS-````--</text>
+<text x="50" y="372" textLength="800" lengthAdjust="spacing" xml:space="preserve">SSSS   -SSS+   -SSSSS    `=SSSSSSSSSs-   `SSSSSSSSSS=     =SSSSSSSSS=    +SSS-   +SSSS-  +SSSSSSSSSS</text>
+<text x="50" y="384" textLength="800" lengthAdjust="spacing" xml:space="preserve">s==s   +s==`    +===s      +==SSSs=+      -+==sSSSs+       -=SSSSs+`     +sss`    `ss==- +==s=ssssss</text>
+</g>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+<text x="28" y="434" fill="#5ee6b0">kawaii-inosuke</text>
+<text x="136" y="434" fill="#6c7d93">~ $</text>
+<text x="172" y="434" fill="#cfd8e3">sketch it. code it. ship it.</text>
+<rect x="398" y="423" width="8" height="14" fill="#cfd8e3"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</g>
+</svg>

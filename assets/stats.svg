@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <defs>
+    <linearGradient id="bg_st" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1824"/>
+      <stop offset="1" stop-color="#070d15"/>
+    </linearGradient>
+    <linearGradient id="ln_st" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee7cf"/>
+      <stop offset="1" stop-color="#9fb8ff"/>
+    </linearGradient>
+    <pattern id="grid_st" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7ee7cf" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="243" rx="14" fill="url(#bg_st)" stroke="#1f3447"/>
+  <rect x=".5" y=".5" width="899" height="243" rx="14" fill="url(#grid_st)"/>
+
+  <text x="28" y="34" font-size="11" letter-spacing="2" fill="#6b8299">GITHUB TELEMETRY</text>
+  <text x="462" y="34" font-size="11" letter-spacing="2" fill="#6b8299">HACKATHONS &amp; ENGINEERING IMPACT</text>
+  <line x1="28" y1="48" x2="872" y2="48" stroke="#1f3447"/>
+  <line x1="446" y1="66" x2="446" y2="220" stroke="#1f3447" stroke-dasharray="3 4"/>
+
+  <rect x="28" y="68" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="42" y="90" font-size="9.5" letter-spacing="1.2" fill="#6b8299">PUBLIC REPOS</text><text x="42" y="120" font-size="24" font-weight="700" fill="#7ee7cf">29</text><rect x="164" y="68" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="178" y="90" font-size="9.5" letter-spacing="1.2" fill="#6b8299">YEARLY COMMITS</text><text x="178" y="120" font-size="24" font-weight="700" fill="#9fb8ff">396</text><rect x="300" y="68" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="314" y="90" font-size="9.5" letter-spacing="1.2" fill="#6b8299">ACTIVE DAYS</text><text x="314" y="120" font-size="24" font-weight="700" fill="#7ee7cf">74</text><rect x="28" y="150" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="42" y="172" font-size="9.5" letter-spacing="1.2" fill="#6b8299">BUSIEST DAY</text><text x="42" y="202" font-size="24" font-weight="700" fill="#f4a261">34</text><rect x="164" y="150" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="178" y="172" font-size="9.5" letter-spacing="1.2" fill="#6b8299">TOTAL STARS</text><text x="178" y="202" font-size="24" font-weight="700" fill="#9fb8ff">7</text><rect x="300" y="150" width="126" height="70" rx="9" fill="#0b1522" stroke="#1f3447"/><text x="314" y="172" font-size="9.5" letter-spacing="1.2" fill="#6b8299">FOLLOWERS</text><text x="314" y="202" font-size="24" font-weight="700" fill="#7ee7cf">15</text>
+  <rect x="462" y="68" width="410" height="32" rx="7" fill="#0b1522" stroke="#1f3447"/><text x="474" y="88" font-size="10.5" font-weight="700" fill="#f4a261">1ST PLACE</text><text x="568" y="88" font-size="11" fill="#e8f1f8">STEAM Hackathon · 36h 3D RN anatomy app</text><rect x="462" y="107" width="410" height="32" rx="7" fill="#0b1522" stroke="#1f3447"/><text x="474" y="127" font-size="10.5" font-weight="700" fill="#7ee7cf">RUNNER-UP</text><text x="568" y="127" font-size="11" fill="#e8f1f8">Hack Odyssey 2025 · Crop irrigation app</text><rect x="462" y="146" width="410" height="32" rx="7" fill="#0b1522" stroke="#1f3447"/><text x="474" y="166" font-size="10.5" font-weight="700" fill="#9fb8ff">1,300+ TESTS</text><text x="568" y="166" font-size="11" fill="#e8f1f8">Next.js + FastAPI workflows @ 91Ninjas</text><rect x="462" y="185" width="410" height="32" rx="7" fill="#0b1522" stroke="#1f3447"/><text x="474" y="205" font-size="10.5" font-weight="700" fill="#7ee7cf">8.83 / 10 GPA</text><text x="568" y="205" font-size="11" fill="#e8f1f8">B.Tech CSE @ SRM · Next Earth Author</text>
+</svg>
