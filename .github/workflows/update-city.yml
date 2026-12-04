@@ -1,0 +1,33 @@
+name: Update contribution city
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"      # every 6 hours
+  workflow_dispatch:            # "Run workflow" button in the Actions tab
+  push:
+    paths:
+      - scripts/generate_city.py
+
+permissions:
+  contents: write
+
+jobs:
+  city:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate city from live contributions
+        env:
+          # Optional: add a classic PAT named GH_PAT (scopes: read:user) so private
+          # contributions are counted exactly as on your profile. Falls back to the default token.
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_city.py --user "${{ github.repository_owner }}" --out assets/contribution-city.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg
+          git diff --staged --quiet || git commit -m "chore: refresh contribution city"
+          git push
