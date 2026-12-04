@@ -46,7 +46,7 @@
 <img src="assets/contribution-city.svg" alt="Contribution City — 3D Isometric Skyline" width="100%" />
 
 <p align="center">
-  <sub>Every building is a day; taller means more contributions.</sub>
+  <sub>Every building is a day; taller means more contributions. Rebuilt automatically every 6 hours.</sub>
 </p>
 
 <br />
@@ -61,6 +61,13 @@
 
 <br /><br />
 
+<p align="center">
+  <img src="assets/insouke_eat.gif" width="220" alt="Inosuke eating" />
+  <br />
+  <sub><em>Fueling up before the next creative sprint &amp; development adventure</em></sub>
+</p>
+
+<br />
 
 <img src="assets/kawaii-inosuke-banner-footer.svg" alt="Kawaii Inosuke — Sketch it. Code it. Ship it." width="100%" />
 
